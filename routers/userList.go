@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
 )
 
 // UserList, Gets and posts the users list

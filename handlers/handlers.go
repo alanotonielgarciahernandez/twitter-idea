@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/Brolervi/Twitter_Chafa/middlewares"
-	"github.com/Brolervi/Twitter_Chafa/routers"
+	"github.com/alanotonielgarciahernandez/twitter-idea/middlewares"
+	"github.com/alanotonielgarciahernandez/twitter-idea/routers"
 	"github.com/gorilla/mux"
 	"github.com/rs/cors"
 )

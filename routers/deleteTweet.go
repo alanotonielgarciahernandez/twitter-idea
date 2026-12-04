@@ -3,7 +3,7 @@ package routers
 import (
 	"net/http"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
 )
 
 // DeleteTweet, Gets the ID of the Tweet to delete

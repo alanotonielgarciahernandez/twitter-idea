@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
 )
 
 // ReadFollowersTweets, Requests all Tweets from the given user's followers

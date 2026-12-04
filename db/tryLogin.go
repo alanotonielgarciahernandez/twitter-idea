@@ -1,7 +1,7 @@
 package db
 
 import (
-	"github.com/Brolervi/Twitter_Chafa/models"
+	"github.com/alanotonielgarciahernandez/twitter-idea/models"
 	"golang.org/x/crypto/bcrypt"
 )
 

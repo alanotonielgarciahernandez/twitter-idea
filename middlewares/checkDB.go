@@ -3,7 +3,7 @@ package middlewares
 import (
 	"net/http"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
 )
 
 // CheckDB, Checks if DB is active

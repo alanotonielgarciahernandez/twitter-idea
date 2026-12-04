@@ -1,4 +1,4 @@
-module github.com/Brolervi/Twitter_Chafa
+module github.com/alanotonielgarciahernandez/twitter-idea
 
 go 1.20
 

@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/Brolervi/Twitter_Chafa/models"
+	"github.com/alanotonielgarciahernandez/twitter-idea/models"
 )
 
 // DeleteRelation, Deletes the given relation from de DB

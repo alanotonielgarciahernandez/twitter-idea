@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
-	"github.com/Brolervi/Twitter_Chafa/models"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/models"
 )
 
 // WriteTweet, Writes a Tweet

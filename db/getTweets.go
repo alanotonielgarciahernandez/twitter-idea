@@ -5,7 +5,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/Brolervi/Twitter_Chafa/models"
+	"github.com/alanotonielgarciahernandez/twitter-idea/models"
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/mongo/options"
 )

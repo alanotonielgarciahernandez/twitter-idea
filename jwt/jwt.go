@@ -3,7 +3,7 @@ package jwt
 import (
 	"time"
 
-	"github.com/Brolervi/Twitter_Chafa/models"
+	"github.com/alanotonielgarciahernandez/twitter-idea/models"
 	jwt "github.com/dgrijalva/jwt-go"
 )
 

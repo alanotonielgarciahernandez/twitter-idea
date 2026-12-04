@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
 )
 
 // ReadTweets, Gets a user's Tweets

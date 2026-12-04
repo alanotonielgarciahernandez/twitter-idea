@@ -3,8 +3,8 @@ package main
 import (
 	"log"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
-	"github.com/Brolervi/Twitter_Chafa/handlers"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/handlers"
 )
 
 func main() {

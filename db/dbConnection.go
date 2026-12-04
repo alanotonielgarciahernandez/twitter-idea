@@ -13,7 +13,7 @@ var MongoCN = DBconnect()
 var clientOptions = options.Client().ApplyURI("mongodb+srv://admon:ad03m07in@cluster0.xpx9x7e.mongodb.net/test") // MongoDB Cluster direction
 
 // DBName, Database Name used in al DB folder endpoints
-var DBName = "Twitter_Chafa" // You can change these names with your DB collection names
+var DBName = "twitter-idea" // You can change these names with your DB collection names
 
 var RelationCollection = "Relations"
 var TweetCollection = "Tweets"

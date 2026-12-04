@@ -3,7 +3,7 @@ package middlewares
 import (
 	"net/http"
 
-	"github.com/Brolervi/Twitter_Chafa/routers"
+	"github.com/alanotonielgarciahernandez/twitter-idea/routers"
 )
 
 // Validate JWT, Validates the JWT that comes with the request

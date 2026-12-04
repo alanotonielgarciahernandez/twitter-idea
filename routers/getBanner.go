@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/Brolervi/Twitter_Chafa/db"
+	"github.com/alanotonielgarciahernandez/twitter-idea/db"
 )
 
 // GetAvatar, Sends user's banner image to HTTP

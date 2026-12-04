@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/Brolervi/Twitter_Chafa/models"
+	"github.com/alanotonielgarciahernandez/twitter-idea/models"
 	"go.mongodb.org/mongo-driver/bson/primitive"
 )
 
