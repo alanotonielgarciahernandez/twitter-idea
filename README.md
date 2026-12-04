@@ -1,6 +1,6 @@
 <div align="center">
 
-# Twitter Chafa
+# Twitter Idea
 
 **Go REST API that implements core Twitter/X features (users, tweets, followers, and timeline).**  
 **API REST en Go que simula las funciones principales de Twitter/X (usuarios, tweets, seguidores y timeline).**
@@ -48,8 +48,8 @@
 ### Steps / Pasos
 
 ```bash
-git clone https://github.com/alanotonielgarciahernandez/Twitter_Chafa.git
-cd Twitter_Chafa
+git clone https://github.com/alanotonielgarciahernandez/twitter-idea.git
+cd twitter-idea
 go mod tidy
 ```
 
